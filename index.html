@@ -2,30 +2,43 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <title>Unit Converter</title>
+  <title>Unit & Currency Converter</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
   <main class="container">
-    <h1>Unit Converter</h1>
+    <h1>Unit & Currency Converter</h1>
 
     <div class="form-group">
-      <label for="amount">Value to convert:</label>
-      <input type="number" id="amount" step="any" placeholder="e.g. 10">
+      <label for="amount">Amount / Value:</label>
+      <input type="number" id="amount" step="any" placeholder="e.g. 100">
     </div>
 
     <div class="form-group">
-      <label for="conversion-type">Conversion:</label>
-      <select id="conversion-type">
-        <option value="km-to-mi">Kilometers (km) → Miles (mi)</option>
-        <option value="mi-to-km">Miles (mi) → Kilometers (km)</option>
-        <option value="c-to-f">Celsius (°C) → Fahrenheit (°F)</option>
-        <option value="f-to-c">Fahrenheit (°F) → Celsius (°C)</option>
-      </select>
+      <label for="conversion-type">Convert:</label>
+      <div class="select-row">
+        <select id="conversion-type">
+          <optgroup label="Units">
+            <option value="km-to-mi">Kilometers (km) → Miles (mi)</option>
+            <option value="mi-to-km">Miles (mi) → Kilometers (km)</option>
+            <option value="c-to-f">Celsius (°C) → Fahrenheit (°F)</option>
+            <option value="f-to-c">Fahrenheit (°F) → Celsius (°C)</option>
+            <option value="kg-to-lb">Kilograms (kg) → Pounds (lb)</option>
+            <option value="lb-to-kg">Pounds (lb) → Kilograms (kg)</option>
+          </optgroup>
+          <optgroup label="Currencies (Fixed Rates)">
+            <option value="pln-to-eur">Polish Złoty (PLN) → Euro (EUR)</option>
+            <option value="eur-to-pln">Euro (EUR) → Polish Złoty (PLN)</option>
+            <option value="pln-to-usd">Polish Złoty (PLN) → US Dollar (USD)</option>
+            <option value="usd-to-pln">US Dollar (USD) → Polish Złoty (PLN)</option>
+          </optgroup>
+        </select>
+        <button id="swap-btn" type="button" class="swap-btn" title="Swap direction">⇄</button>
+      </div>
     </div>
 
-    <button id="convert-btn" type="button">Convert</button>
+    <button id="convert-btn" type="button" class="primary-btn">Convert</button>
 
     <p id="error-msg" class="error hidden"></p>
     <div id="result-box" class="results-box hidden"></div>
