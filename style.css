@@ -18,7 +18,7 @@ body {
   border-radius: 12px;
   box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
   width: 100%;
-  max-width: 420px;
+  max-width: 440px;
 }
 
 h1 {
@@ -55,7 +55,27 @@ select:focus {
   border-color: #2563eb;
 }
 
-button {
+.select-row {
+  display: flex;
+  gap: 8px;
+}
+
+.swap-btn {
+  padding: 0 14px;
+  background-color: #e2e8f0;
+  color: #1e293b;
+  border: none;
+  border-radius: 8px;
+  font-size: 1.1rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.swap-btn:hover {
+  background-color: #cbd5e1;
+}
+
+.primary-btn {
   width: 100%;
   padding: 12px;
   background-color: #2563eb;
@@ -68,7 +88,7 @@ button {
   margin-top: 8px;
 }
 
-button:hover {
+.primary-btn:hover {
   background-color: #1d4ed8;
 }
 
